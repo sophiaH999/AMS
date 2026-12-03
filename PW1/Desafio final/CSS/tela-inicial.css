@@ -3,6 +3,7 @@
    --cor-secundaria:#a8c686;
    --cor-terciaria:#8b5e4b;
    --cor-quaternaria:#f4c7ab;
+   --cor-cardapio:#d7e8b6;
 
    --fonte-principal:'poppins', sans-serif;
 }
@@ -129,40 +130,43 @@ ul{list-style: none;}
 
 .destaque h3{font-size: 1.4rem; color: var(--floresta);}
 
-.cardapio-grid{
+.produto-grid{
     display:grid;
     grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
     gap:1.5rem;
 }
 
-.prato{
+.produto{
     display:flex;    
     flex-direction: column;
     background: var(--branco);
     border-radius: 1rem;
     overflow: hidden;
 }
-.prato-foto{
+.produto-foto{
     display:grid;
     place-items: center;
     height: 150px;
     font-size: 4rem;
-}
-.cor-1{background: #f2c9bd;}.cor-2{background:#cfe3d3;} .cor-3{background: #f3dfa6;}
-.cor-4{background: #d7e8b6;}.cor-5{background: #f5d7a1;} .cor-6{background: #f7efa0;}
 
-.prato-corpo{
+}
+.imagem{
+    width: 150px;
+}
+.cor-1{background:#ffff;}
+
+.produto-corpo{
     flex:1;
     padding: 1rem 1.2rem 1.3rem;
 }
-.prato-linha{
+.produto-linha{
     display:flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 1rem;
     margin-bottom: .4rem;
 }
-.prato-linha h3 {font-size:1.15rem;}
+.produto-linha h3 {font-size:1.15rem;}
 .preco{font-weight: 600;color:var(--pimenta);white-space: nowrap;}
 
 .visite-grid{
@@ -185,29 +189,6 @@ ul{list-style: none;}
 .lista-horarios span:first-child{font-weight: 600;}
 .endereco{margin-top: 1.5rem;}
 
-.reserva{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    padding: 1.8rem;
-    background: var(--salvia);
-    border-radius: 1rem;
-}
-
-.reserva h3, .reerva .botao{grid-column: 1 / -1;}
-.reserva label{ display: flex; flex-direction: column; gap: .3rem; font-weight: 600;}
-.reserva input{padding: .65rem; border: 2px solid #b9cbbd; border-radius: .5rem; font: inherit;}
-
-.rodape{
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: .5rem;
-    padding: 1.5rem 5vw;
-    background: var(--tinta);
-    color: var(--salvia);
-    font-size: .9rem;
-}
 
 @media (max-width:900px){
     .hero, .visite-grid {grid-template-columns: 1fr;}
@@ -216,5 +197,4 @@ ul{list-style: none;}
 }
 @media (max-width: 520px){
 .menu{gap: .9rem; font-size: .95rem;}
-.reserva {grid-template-columns: 1fr;}
 }
